@@ -197,13 +197,15 @@ La aplicación tiene las mismas páginas que el programa de Windows, salvo la ac
 2. Elija un idioma. Si quiere mirar primero, abra la demo. Funciona sin Raspberry Pi y sin impresoras.
 3. Prepare la tarjeta SD. El instalador descarga Raspberry Pi OS del sitio oficial y lo escribe en la tarjeta con sus ajustes. **Se borra todo lo que haya en la tarjeta elegida.**
 4. Ponga la tarjeta en el Raspberry Pi y enciéndalo. El primer arranque necesita Internet y tarda varios minutos.
-5. Instale BamPI en el ordenador con el mismo instalador e inicie sesión con el nombre y la contraseña que eligió.
+5. Instale BamPI en el ordenador con el mismo instalador e inicie sesión con el nombre y la contraseña que eligió. Puede elegir la carpeta y si quiere un acceso directo en el escritorio.
 6. Añada sus impresoras.
 7. Para Android, abra la dirección del Raspberry Pi en el navegador del teléfono y descargue la aplicación, o tome `BamPI.apk` de la página Releases.
 
 ![Installer, first page](screenshots/es/installer.png)
 
 ![Installer, settings for the Raspberry Pi](screenshots/es/installer-settings.png)
+
+![Installer, BamPI on the computer](screenshots/es/installer-app.png)
 
 ## Qué se ha probado
 
