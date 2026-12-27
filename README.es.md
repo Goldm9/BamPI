@@ -10,6 +10,8 @@ Las impresoras funcionan en modo LAN Only con Developer Mode activado. BamPI no 
 
 BamPI es un programa independiente. Bambu Lab no lo ha creado, no lo ha aprobado y no le da soporte.
 
+**Descargar:** [Windows (BamPI-Setup.exe)](https://github.com/Goldm9/BamPI/releases/latest/download/BamPI-Setup.exe) · [Android (BamPI.apk)](https://github.com/Goldm9/BamPI/releases/latest/download/BamPI.apk)
+
 ![Printers page](screenshots/es/printers.png)
 
 > Las capturas muestran la demo incluida. Las impresoras, los archivos, las memorias y las personas son inventados, y la cámara muestra una imagen de prueba.

@@ -10,6 +10,8 @@ BamPI управляет несколькими принтерами Bambu Lab �
 
 BamPI — независимая программа. Bambu Lab её не создавала, не одобряла и не поддерживает.
 
+**Скачать:** [Windows (BamPI-Setup.exe)](https://github.com/Goldm9/BamPI/releases/latest/download/BamPI-Setup.exe) · [Android (BamPI.apk)](https://github.com/Goldm9/BamPI/releases/latest/download/BamPI.apk)
+
 ![Printers page](screenshots/ru/printers.png)
 
 > На скриншотах показано встроенное демо. Принтеры, файлы, накопители и люди на них вымышлены, а камера показывает тестовую картинку.

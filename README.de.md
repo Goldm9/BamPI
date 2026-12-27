@@ -10,6 +10,8 @@ Die Drucker arbeiten im Modus LAN Only mit eingeschaltetem Developer Mode. Die C
 
 BamPI ist ein unabhängiges Programm. Es wurde nicht von Bambu Lab entwickelt oder genehmigt und wird nicht von Bambu Lab unterstützt.
 
+**Herunterladen:** [Windows (BamPI-Setup.exe)](https://github.com/Goldm9/BamPI/releases/latest/download/BamPI-Setup.exe) · [Android (BamPI.apk)](https://github.com/Goldm9/BamPI/releases/latest/download/BamPI.apk)
+
 ![Printers page](screenshots/de/printers.png)
 
 > Die Bilder zeigen die eingebaute Demo. Drucker, Dateien, Laufwerke und Personen darin sind erfunden, und die Kamera zeigt ein Testbild.

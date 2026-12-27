@@ -10,6 +10,8 @@ The printers work in LAN Only mode with Developer Mode on. BamPI does not use th
 
 BamPI is an independent program. It is not made, approved or supported by Bambu Lab.
 
+**Download:** [Windows (BamPI-Setup.exe)](https://github.com/Goldm9/BamPI/releases/latest/download/BamPI-Setup.exe) · [Android (BamPI.apk)](https://github.com/Goldm9/BamPI/releases/latest/download/BamPI.apk)
+
 ![Printers page](screenshots/en/printers.png)
 
 > The screenshots show the built-in demo. The printers, files, drives and people in them are invented, and the camera shows a test picture.
